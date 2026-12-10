@@ -1,9 +1,12 @@
+# Order simulators. They start at 0 replicas so they don't keep the free SQL database awake.
+# Generate test data:  kubectl scale deployment virtual-customer virtual-worker --replicas=1
+# Stop afterwards:     kubectl scale deployment virtual-customer virtual-worker --replicas=0
 apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: virtual-customer
 spec:
-  replicas: 1
+  replicas: 0
   selector:
     matchLabels:
       app: virtual-customer
@@ -22,7 +25,7 @@ spec:
             - name: ORDER_SERVICE_URL
               value: http://order-service:3000/
             - name: ORDERS_PER_HOUR
-              value: "200"
+              value: "30"
           resources:
             requests:
               cpu: 1m
@@ -36,7 +39,7 @@ kind: Deployment
 metadata:
   name: virtual-worker
 spec:
-  replicas: 1
+  replicas: 0
   selector:
     matchLabels:
       app: virtual-worker
@@ -55,7 +58,7 @@ spec:
             - name: MAKELINE_SERVICE_URL
               value: http://makeline-service:3001
             - name: ORDERS_PER_HOUR
-              value: "50"
+              value: "20"
           resources:
             requests:
               cpu: 1m

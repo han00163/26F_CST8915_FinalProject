@@ -1,0 +1,25 @@
+# Kubernetes service accounts linked to Azure managed identities (workload identity).
+# No passwords or connection strings: each pod gets a short-lived Entra ID token.
+#
+#   order-service-sa    -> id-order-service     (Azure Service Bus Data Sender on queue "orders")
+#   makeline-service-sa -> id-makeline-service  (Azure Service Bus Data Receiver on queue "orders"
+#                                                + SQL user with db_datareader/db_datawriter)
+#
+# Replace the two client IDs with:
+#   az identity show -g cst8915_FinalProject -n id-order-service    --query clientId -o tsv
+#   az identity show -g cst8915_FinalProject -n id-makeline-service --query clientId -o tsv
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: order-service-sa
+  namespace: default
+  annotations:
+    azure.workload.identity/client-id: "<ORDER_SERVICE_CLIENT_ID>"
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: makeline-service-sa
+  namespace: default
+  annotations:
+    azure.workload.identity/client-id: "<MAKELINE_SERVICE_CLIENT_ID>"
