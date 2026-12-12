@@ -10,7 +10,7 @@ A working prototype for Best Buy: customers order electronics in **store-front**
 | Database for orders and their status | Azure SQL Database |
 | Analytics service | Azure Data Explorer (ADX) |
 
-**Manager pitch video:** _TODO: YouTube link_
+**Manager pitch video:** [Watch on YouTube](https://www.youtube.com/watch?v=xFNHcgvLKX4)
 
 ## Contents
 
@@ -71,7 +71,9 @@ The product catalogue is deliberately kept as a hard-coded list in product-servi
 
 Database schema: [`database/schema.sql`](database/schema.sql) (`dbo.orders` and `dbo.order_items`).
 
-_TODO: screenshot of store-front with the Best Buy products (`screenshots/01-store-front.png`)._
+store-front with the Best Buy catalogue:
+
+![store-front](screenshots/01-store-front.png)
 
 Order 7 in store-admin (a Samsung 65" TV, still Pending, before it was completed):
 
@@ -236,8 +238,6 @@ The product illustrations and the "BEST BUY" logo are simple drawings made for t
 | 11 | Simulator orders stuck in the queue with no error | Compared virtual-worker, makeline-service and queue counts | makeline-service reused one Service Bus connection, which Service Bus drops after about 10 idle minutes, and reconnecting didn't fit in the 3-second receive window. Changed makeline-service to open a fresh connection per fetch; orders flowed again, and a test after 30 idle minutes passed. One message reached the dead-letter queue from the repeated timed-out deliveries. |
 
 ## Use of generative AI
-
-_TODO: check the course policy and adjust this section._
 
 I used Claude (Anthropic) as an assistant during this project: to plan the work, explain Azure and Kubernetes concepts, draft and review code changes (makeline-service, order-service), the Kubernetes manifests, the analytics queries, the deployment guide and this README, and to draw the architecture diagram and product illustrations. I reviewed, ran and tested all of it myself on my own Azure subscription, and the decisions, testing and troubleshooting are my own.
 
