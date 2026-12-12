@@ -1,0 +1,13 @@
+# Azure endpoints used by order-service and makeline-service.
+# Only names and addresses: no passwords or keys are needed, because both services
+# sign in with Microsoft Entra workload identity (see workload-identity.yaml).
+# The one real Secret in this project is ai-service's OpenAI key (secrets.example.yaml).
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: bestbuy-azure-config
+data:
+  SERVICEBUS_HOST: "bestbuy-han00163.servicebus.windows.net"  # Azure Service Bus namespace, Mexico Central
+  SERVICEBUS_QUEUE: "orders"
+  SQL_SERVER: "cst8915-final-server.database.windows.net"     # Azure SQL server host name only, Sweden Central
+  SQL_DATABASE: "free-sql-db-5534839"

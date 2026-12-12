@@ -124,6 +124,7 @@ cd "Deployment Files"
   -replace "<MAKELINE_SERVICE_CLIENT_ID>", $MAKE_CLIENT | Set-Content workload-identity.local.yaml
 
 kubectl apply -f workload-identity.local.yaml
+kubectl apply -f config-maps.yaml              # Azure endpoints (ConfigMap)
 kubectl apply -f aps-all-in-one.yaml          # ai-service starts at 0 replicas (no OpenAI keys)
 kubectl apply -f admin-tasks.yaml            # simulators start at 0 replicas
 ```
