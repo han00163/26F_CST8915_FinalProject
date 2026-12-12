@@ -117,16 +117,41 @@ _TODO: screenshot of the ADX time chart._
 
 ## Cost estimate
 
-_TODO: monthly cost in CAD per service and in total at 10,000 orders per month, with region, tier and usage assumptions and links to the Azure pricing pages. List prices, before student credits or free offers._
+**Estimated total: about CAD 351 per month at 10,000 orders per month**, or about 3.5 cents per order.
 
-| Service | Assumptions | Monthly cost (CAD) |
-| --- | --- | --- |
-| AKS (Free tier control plane + node VMs, disks) | TODO | TODO |
-| Load balancer and public IPs | TODO | TODO |
-| Azure Service Bus Basic | TODO | TODO |
-| Azure SQL Database | TODO | TODO |
-| Azure Data Explorer | TODO | TODO |
-| **Total** | | **TODO** |
+**Assumptions**
+
+- **Prices:** Azure pay-as-you-go list prices in CAD, before student credits and free offers, retrieved on 12 Dec 2026 from the official [Azure Retail Prices API](https://learn.microsoft.com/rest/api/cost-management/retail-prices/azure-retail-prices). The scripts and the raw price lists are in [`cost-estimate/`](cost-estimate/).
+- **Regions and tiers:** as deployed (see [Components](#components)): Mexico Central, except Azure SQL in Sweden Central. Azure doesn't list a Mexico Central price for the `B2s v2` VM, so the Canada Central rate is used for the AKS node.
+- **Hours:** a month is 730 hours. The AKS cluster runs all month. The store is staffed 12 hours a day, so Azure SQL is online about 13 hours a day (12 hours plus the 1-hour auto-pause delay). The manager runs the analytics for 2 hours on 22 business days, and the ADX cluster is stopped the rest of the time.
+- **Workload:** 10,000 orders per month. Each order is 3 Service Bus operations (send, receive, complete), plus about 36,500 fetches a month. About 100 GB a month of web traffic through the load balancer.
+- **Not included** because they are negligible at this scale or free: managed identities and Entra ID, cross-region data transfer between Mexico Central and Sweden Central (a few MB of order data), ADX storage, GitHub Actions and Docker Hub for public repositories.
+
+| Service | Assumption | Unit price (CAD) | Monthly cost (CAD) |
+| --- | --- | --- | --- |
+| AKS control plane | Free tier | $0 | 0.00 |
+| AKS node VM | 1 × `B2s v2` Linux, 730 h | $0.1328 / hour | 96.94 |
+| AKS node OS disk | 1 × Premium SSD P10, 128 GB | $31.0364 / month | 31.04 |
+| Public IP addresses | 3 × Standard static IPv4 (outbound, store-front, store-admin), 730 h | $0.0072 / hour each | 15.77 |
+| Load Balancer | Standard, up to 5 rules, 730 h + 100 GB processed | $0.0358 / hour + $0.0072 / GB | 26.85 |
+| Azure Service Bus | Basic, 66,500 operations | $0.0787 / million operations | 0.01 |
+| Azure SQL Database compute | General Purpose serverless Gen5, 0.5 vCore minimum, 390 h online | $0.8216 / vCore-hour | 160.21 |
+| Azure SQL Database storage | 32 GB maximum size | $0.1959 / GB-month | 6.27 |
+| Azure Data Explorer | Dev cluster: engine `D11 v2` + data management `D1 v2`, 44 h; no ADX markup on Dev clusters | $0.2262 + $0.0898 / hour | 13.90 |
+| **Total** | | | **350.99** |
+
+**What drives the cost.** Almost all of it is fixed: the AKS node and its networking (about CAD 170) and the hours Azure SQL is online (about CAD 160). The orders themselves cost almost nothing: 10,000 orders add about one cent of Service Bus operations and a few dollars of storage and traffic. The same setup could handle many times more orders before anything needs to grow.
+
+**Trade-offs considered**
+
+| Choice made | Alternative | Monthly cost of the alternative (CAD) | Why |
+| --- | --- | --- | --- |
+| AKS Free tier | Standard tier, with an uptime SLA | + 104.46 | A prototype doesn't need an SLA; production would |
+| Azure SQL serverless, pausing when the store is closed | Serverless online all month | 299.88 compute instead of 160.21 | The database is only needed while staff are working |
+| ADX started only for analytics | ADX running all month | 230.68 instead of 13.90 | The manager's question doesn't need a live dashboard |
+| Service Bus Basic | Standard (topics) | about + 15.48 base charge | One sender and one receiver don't need topics |
+
+Pricing pages: [AKS](https://azure.microsoft.com/en-ca/pricing/details/kubernetes-service/) · [Linux VMs](https://azure.microsoft.com/en-ca/pricing/details/virtual-machines/linux/) · [Managed disks](https://azure.microsoft.com/en-ca/pricing/details/managed-disks/) · [IP addresses](https://azure.microsoft.com/en-ca/pricing/details/ip-addresses/) · [Load Balancer](https://azure.microsoft.com/en-ca/pricing/details/load-balancer/) · [Service Bus](https://azure.microsoft.com/en-ca/pricing/details/service-bus/) · [Azure SQL Database](https://azure.microsoft.com/en-ca/pricing/details/azure-sql-database/single/) · [Azure Data Explorer](https://azure.microsoft.com/en-ca/pricing/details/data-explorer/) and its [pricing guide](https://learn.microsoft.com/azure/data-explorer/pricing-calculator) (no markup on Dev clusters).
 
 ## Deployment
 
