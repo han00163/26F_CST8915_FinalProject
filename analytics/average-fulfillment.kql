@@ -1,0 +1,28 @@
+// Manager's question: what's the average time from order placed to order fulfilled?
+// Runs in Azure Data Explorer (cluster bestbuyadx, database bestbuy).
+// ADX reads the orders straight from Azure SQL with the sql_request plugin;
+// sign-in uses your Microsoft Entra account (Active Directory Integrated).
+// placed_at and fulfilled_at are UTC. Only completed orders (status 2) count.
+// The ADX query editor runs the block the cursor is in (blocks are separated by
+// blank lines), so each query below is complete on its own.
+
+// 1. The answer: average, fastest and slowest time from placed to fulfilled, in minutes
+let sqlConn = @'Server=tcp:cst8915-final-server.database.windows.net,1433;Initial Catalog=free-sql-db-5534839;Authentication="Active Directory Integrated";';
+evaluate sql_request(sqlConn,
+    'SELECT order_id, placed_at, fulfilled_at FROM dbo.orders WHERE status = 2 AND fulfilled_at IS NOT NULL')
+| extend minutes = (fulfilled_at - placed_at) / 1m
+| summarize completed_orders = count(),
+            avg_minutes = round(avg(minutes), 2),
+            min_minutes = round(min(minutes), 2),
+            max_minutes = round(max(minutes), 2)
+
+// 2. The same average per 15-minute period (by the time the order was placed),
+//    to show how waiting time changes with load
+let sqlConn = @'Server=tcp:cst8915-final-server.database.windows.net,1433;Initial Catalog=free-sql-db-5534839;Authentication="Active Directory Integrated";';
+evaluate sql_request(sqlConn,
+    'SELECT order_id, placed_at, fulfilled_at FROM dbo.orders WHERE status = 2 AND fulfilled_at IS NOT NULL')
+| extend minutes = (fulfilled_at - placed_at) / 1m
+| summarize completed_orders = count(), avg_minutes = round(avg(minutes), 2)
+    by period_start = bin(placed_at, 15m)
+| order by period_start asc
+| render timechart with (ycolumns = avg_minutes, title = "Average minutes from placed to fulfilled")
