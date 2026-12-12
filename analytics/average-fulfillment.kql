@@ -17,12 +17,14 @@ evaluate sql_request(sqlConn,
             max_minutes = round(max(minutes), 2)
 
 // 2. The same average per 15-minute period (by the time the order was placed),
-//    to show how waiting time changes with load
+//    to show how waiting time changes with load. The where line keeps only the
+//    12 Dec simulator run (13:00 UTC = 08:00 Toronto); change or remove it for other runs.
 let sqlConn = @'Server=tcp:cst8915-final-server.database.windows.net,1433;Initial Catalog=free-sql-db-5534839;Authentication="Active Directory Integrated";';
 evaluate sql_request(sqlConn,
     'SELECT order_id, placed_at, fulfilled_at FROM dbo.orders WHERE status = 2 AND fulfilled_at IS NOT NULL')
 | extend minutes = (fulfilled_at - placed_at) / 1m
+| where placed_at >= datetime(2026-12-12 13:00)
 | summarize completed_orders = count(), avg_minutes = round(avg(minutes), 2)
     by period_start = bin(placed_at, 15m)
 | order by period_start asc
-| render timechart with (ycolumns = avg_minutes, title = "Average minutes from placed to fulfilled")
+| render timechart with (ycolumns = avg_minutes, title = "Average minutes from placed to fulfilled (UTC)")
