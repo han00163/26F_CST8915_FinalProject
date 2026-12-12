@@ -187,7 +187,7 @@ spec:
         "kubernetes.io/os": linux
       containers:
         - name: product-service
-          image: ramymohamed/product-service:lab8 # Custom product service image
+          image: w20952/bestbuy-product-service:v1 # Custom product service image
           imagePullPolicy: Always
           ports:
             - containerPort: 3002 # Product service listens on this port
@@ -249,7 +249,7 @@ spec:
         "kubernetes.io/os": linux
       containers:
         - name: store-front
-          image: ramymohamed/store-front:lab8 # Front-end store application
+          image: w20952/bestbuy-store-front:v1 # Front-end store application
           imagePullPolicy: Always
           ports:
             - containerPort: 8080 # Front-end app port
@@ -320,7 +320,7 @@ spec:
         "kubernetes.io/os": linux
       containers:
         - name: store-admin
-          image: ramymohamed/store-admin:lab8 # Admin interface for store
+          image: w20952/bestbuy-store-admin:v1 # Admin interface for store
           imagePullPolicy: Always
           ports:
             - containerPort: 8081 # Admin app port
