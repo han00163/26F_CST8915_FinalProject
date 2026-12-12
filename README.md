@@ -71,7 +71,15 @@ The product catalogue is deliberately kept as a hard-coded list in product-servi
 
 Database schema: [`database/schema.sql`](database/schema.sql) (`dbo.orders` and `dbo.order_items`).
 
-_TODO: screenshots of store-front, an order in store-admin, and the order row in Azure SQL._
+_TODO: screenshot of store-front with the Best Buy products (`screenshots/01-store-front.png`)._
+
+Order 7 in store-admin (a Samsung 65" TV, still Pending, before it was completed):
+
+![Order 7 in store-admin](screenshots/02-store-admin-order.png)
+
+The same order in Azure SQL after it was completed: `status = 2`, placed 12:33:42 UTC, fulfilled 12:35:43 UTC:
+
+![Order 7 in Azure SQL](screenshots/03-sql-order.png)
 
 ## Business analytics
 
@@ -93,11 +101,17 @@ How long customers wait is a direct measure of service quality, and it shows whe
 
 **How I know the result is correct.** The same calculation run directly on Azure SQL ([`analytics/average-fulfillment.sql`](analytics/average-fulfillment.sql), in the portal's Query editor) returns exactly the same four numbers. ADX reads the rows from Azure SQL at query time, so both answers come from the same data by two independent routes.
 
-_TODO: screenshots of the ADX result and the SQL result side by side._
+ADX result:
+
+![ADX result](screenshots/04-adx-result.png)
+
+The same calculation on Azure SQL:
+
+![SQL check](screenshots/05-sql-check.png)
 
 **What it tells the manager.** Query 2 shows the average per 15-minute period. Waiting time rose from under a minute to about 27 minutes within an hour, because orders arrived faster (60/h) than they were completed (50/h). When orders outpace fulfilment capacity, waits grow quickly, so the store should add capacity at busy times.
 
-_TODO: screenshot of the ADX time chart._
+![Average minutes from placed to fulfilled, per 15 minutes (UTC)](screenshots/06-adx-chart.png)
 
 ## Design rationale and trade-offs
 
