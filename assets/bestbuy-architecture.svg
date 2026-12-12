@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="1010" viewBox="0 0 1360 1010" font-family="Segoe UI, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<marker id="ar3b8beb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b8beb"/></marker>
+<marker id="ar0078d4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0078d4"/></marker>
+<marker id="ar8a8f98" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8f98"/></marker>
+<marker id="ar6b5bd2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b5bd2"/></marker>
+</defs>
+<rect width="1360" height="1010" fill="#ffffff"/>
+<text x="30" y="40" font-size="24" font-weight="700" fill="#1f2328">Best Buy store on AKS: infrastructure view</text>
+<rect x="190" y="70" width="640" height="730" rx="14" fill="#f7fafe" stroke="#326ce5" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="210" y="98" font-size="15" font-weight="700" fill="#326ce5">AKS cluster bestbuy-aks · Mexico Central · 1 node Standard_B2s_v2</text>
+<circle cx="95" cy="233" r="15" fill="#2b9be0"/>
+<path d="M69,277 Q69,251 95,251 Q121,251 121,277 Z" fill="#2b9be0"/>
+<text x="95" y="299" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">Customers</text>
+<circle cx="95" cy="523" r="15" fill="#e0706a"/>
+<path d="M69,567 Q69,541 95,541 Q121,541 121,567 Z" fill="#e0706a"/>
+<text x="95" y="589" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">Employees</text>
+<circle cx="1285" cy="713" r="15" fill="#3f9b5a"/>
+<path d="M1259,757 Q1259,731 1285,731 Q1311,731 1311,757 Z" fill="#3f9b5a"/>
+<text x="1285" y="779" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">Manager</text>
+<rect x="220" y="130" width="170" height="64" rx="4" fill="#ffffff" stroke="#3b8beb" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="305.0" y="158.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2328">virtual-customer</text>
+<text x="305.0" y="177.0" text-anchor="middle" font-size="13" fill="#57606a">Rust · simulator</text>
+<rect x="220" y="225" width="170" height="72" rx="4" fill="#ffffff" stroke="#3b8beb" stroke-width="2"/>
+<text x="305.0" y="257.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2328">store-front</text>
+<text x="305.0" y="276.0" text-anchor="middle" font-size="13" fill="#57606a">Vue.js</text>
+<rect x="220" y="515" width="170" height="72" rx="4" fill="#ffffff" stroke="#3b8beb" stroke-width="2"/>
+<text x="305.0" y="547.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2328">store-admin</text>
+<text x="305.0" y="566.0" text-anchor="middle" font-size="13" fill="#57606a">Vue.js</text>
+<rect x="220" y="620" width="170" height="64" rx="4" fill="#ffffff" stroke="#3b8beb" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="305.0" y="648.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2328">virtual-worker</text>
+<text x="305.0" y="667.0" text-anchor="middle" font-size="13" fill="#57606a">Rust · simulator</text>
+<rect x="520" y="150" width="190" height="82" rx="4" fill="#ffffff" stroke="#3b8beb" stroke-width="2"/>
+<text x="615.0" y="178.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2328">order-service</text>
+<text x="615.0" y="197.0" text-anchor="middle" font-size="13" fill="#57606a">Node.js</text>
+<text x="615.0" y="216.0" text-anchor="middle" font-size="13" fill="#57606a">SA: order-service-sa</text>
+<rect x="520" y="300" width="190" height="72" rx="4" fill="#ffffff" stroke="#3b8beb" stroke-width="2"/>
+<text x="615.0" y="332.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2328">product-service</text>
+<text x="615.0" y="351.0" text-anchor="middle" font-size="13" fill="#57606a">Rust · catalogue</text>
+<rect x="520" y="455" width="190" height="82" rx="4" fill="#ffffff" stroke="#3b8beb" stroke-width="2"/>
+<text x="615.0" y="483.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2328">makeline-service</text>
+<text x="615.0" y="502.0" text-anchor="middle" font-size="13" fill="#57606a">Go</text>
+<text x="615.0" y="521.0" text-anchor="middle" font-size="13" fill="#57606a">SA: makeline-service-sa</text>
+<rect x="520" y="650" width="190" height="72" rx="4" fill="#ffffff" stroke="#3b8beb" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="615.0" y="682.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2328">ai-service</text>
+<text x="615.0" y="701.0" text-anchor="middle" font-size="13" fill="#57606a">Python · 0 replicas</text>
+<rect x="950" y="150" width="240" height="100" rx="10" fill="#eef6fd" stroke="#0078d4" stroke-width="2"/>
+<text x="1070.0" y="187.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2328">Azure Service Bus</text>
+<text x="1070.0" y="206.0" text-anchor="middle" font-size="13" fill="#57606a">Basic · queue: orders</text>
+<text x="1070.0" y="225.0" text-anchor="middle" font-size="13" fill="#57606a">Mexico Central</text>
+<rect x="950" y="450" width="240" height="100" rx="10" fill="#eef6fd" stroke="#0078d4" stroke-width="2"/>
+<text x="1070.0" y="487.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2328">Azure SQL Database</text>
+<text x="1070.0" y="506.0" text-anchor="middle" font-size="13" fill="#57606a">orders · order_items</text>
+<text x="1070.0" y="525.0" text-anchor="middle" font-size="13" fill="#57606a">free offer · Sweden Central</text>
+<rect x="950" y="690" width="240" height="100" rx="10" fill="#eef6fd" stroke="#0078d4" stroke-width="2"/>
+<text x="1070.0" y="727.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2328">Azure Data Explorer</text>
+<text x="1070.0" y="746.0" text-anchor="middle" font-size="13" fill="#57606a">bestbuyadx · KQL · Mexico Central</text>
+<text x="1070.0" y="765.0" text-anchor="middle" font-size="13" fill="#57606a">avg time placed → fulfilled</text>
+<rect x="950" y="30" width="240" height="82" rx="10" fill="#f3f0ff" stroke="#6b5bd2" stroke-width="2"/>
+<text x="1070.0" y="58.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2328">Microsoft Entra ID</text>
+<text x="1070.0" y="77.0" text-anchor="middle" font-size="13" fill="#57606a">workload identity</text>
+<text x="1070.0" y="96.0" text-anchor="middle" font-size="13" fill="#57606a">no passwords</text>
+<rect x="950" y="840" width="240" height="64" rx="4" fill="#f6f6f4" stroke="#8a8f98" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="1070.0" y="868.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2328">OpenAI API</text>
+<text x="1070.0" y="887.0" text-anchor="middle" font-size="13" fill="#57606a">GPT + image model</text>
+<path d="M150,261 C184.0,261 184.0,261 218,261" fill="none" stroke="#3b8beb" stroke-width="2" marker-end="url(#ar3b8beb)"/>
+<path d="M150,551 C184.0,551 184.0,551 218,551" fill="none" stroke="#3b8beb" stroke-width="2" marker-end="url(#ar3b8beb)"/>
+<path d="M390,255 C454.0,255 454.0,191 518,191" fill="none" stroke="#3b8beb" stroke-width="2" marker-end="url(#ar3b8beb)"/>
+<text x="454.0" y="206" text-anchor="middle" font-size="12.5" fill="#57606a" paint-order="stroke" stroke="#ffffff" stroke-width="4">place order</text>
+<path d="M390,270 C454.0,270 454.0,330 518,330" fill="none" stroke="#3b8beb" stroke-width="2" marker-end="url(#ar3b8beb)"/>
+<text x="454.0" y="306" text-anchor="middle" font-size="12.5" fill="#57606a" paint-order="stroke" stroke="#ffffff" stroke-width="4">products</text>
+<path d="M390,540 C454.0,540 454.0,345 518,345" fill="none" stroke="#3b8beb" stroke-width="2" marker-end="url(#ar3b8beb)"/>
+<text x="470" y="405" text-anchor="middle" font-size="12.5" fill="#57606a" paint-order="stroke" stroke="#ffffff" stroke-width="4">manage products</text>
+<path d="M390,551 C454.0,551 454.0,496 518,496" fill="none" stroke="#3b8beb" stroke-width="2" marker-end="url(#ar3b8beb)"/>
+<text x="454.0" y="515" text-anchor="middle" font-size="12.5" fill="#57606a" paint-order="stroke" stroke="#ffffff" stroke-width="4">fetch / complete</text>
+<path d="M390,565 C454.0,565 454.0,686 518,686" fill="none" stroke="#3b8beb" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ar3b8beb)"/>
+<path d="M390,162 C454.0,162 454.0,175 518,175" fill="none" stroke="#3b8beb" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ar3b8beb)"/>
+<path d="M390,652 C454.0,652 454.0,516 518,516" fill="none" stroke="#3b8beb" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ar3b8beb)"/>
+<path d="M710,185 C829.0,185 829.0,190 948,190" fill="none" stroke="#0078d4" stroke-width="2" marker-end="url(#ar0078d4)"/>
+<text x="770" y="176" text-anchor="middle" font-size="12.5" fill="#57606a" paint-order="stroke" stroke="#ffffff" stroke-width="4">send (Sender role)</text>
+<path d="M948,225 C829.0,225 829.0,478 710,478" fill="none" stroke="#0078d4" stroke-width="2" marker-end="url(#ar0078d4)"/>
+<text x="872" y="340" text-anchor="start" font-size="12.5" fill="#57606a" paint-order="stroke" stroke="#ffffff" stroke-width="4">receive (Receiver role)</text>
+<path d="M710,505 C829.0,505 829.0,500 948,500" fill="none" stroke="#0078d4" stroke-width="2" marker-end="url(#ar0078d4)"/>
+<text x="770" y="493" text-anchor="middle" font-size="12.5" fill="#57606a" paint-order="stroke" stroke="#ffffff" stroke-width="4">save orders</text>
+<path d="M1070,552 L1070,686" fill="none" stroke="#0078d4" stroke-width="2" marker-end="url(#ar0078d4)"/>
+<text x="1082" y="624" font-size="12.5" fill="#57606a">sql_request (reads SQL)</text>
+<path d="M1190,745 C1224.0,745 1224.0,745 1258,745" fill="none" stroke="#0078d4" stroke-width="2" marker-end="url(#ar0078d4)"/>
+<path d="M948,71 C890,71 880,110 834,110" fill="none" stroke="#6b5bd2" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#ar6b5bd2)"/>
+<text x="900" y="62" text-anchor="end" font-size="12.5" fill="#57606a">tokens</text>
+<path d="M710,690 C829.0,690 829.0,872 948,872" fill="none" stroke="#8a8f98" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ar8a8f98)"/>
+<rect x="190" y="860" width="640" height="120" rx="14" fill="#fafafa" stroke="#c9ccd1" stroke-width="1.5"/>
+<text x="210" y="886" font-size="15" font-weight="700" fill="#57606a">CI/CD (one pipeline per component)</text>
+<rect x="215" y="900" width="160" height="60" rx="4" fill="#f6f6f4" stroke="#8a8f98" stroke-width="2"/>
+<text x="295.0" y="926.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2328">GitHub Actions</text>
+<text x="295.0" y="945.0" text-anchor="middle" font-size="13" fill="#57606a">build · test · release</text>
+<rect x="430" y="900" width="160" height="60" rx="4" fill="#f6f6f4" stroke="#8a8f98" stroke-width="2"/>
+<text x="510.0" y="926.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2328">Docker Hub</text>
+<text x="510.0" y="945.0" text-anchor="middle" font-size="13" fill="#57606a">w20952/&lt;service&gt;:v1</text>
+<rect x="645" y="900" width="165" height="60" rx="4" fill="#f6f6f4" stroke="#8a8f98" stroke-width="2"/>
+<text x="727.5" y="926.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2328">kubectl deploy</text>
+<text x="727.5" y="945.0" text-anchor="middle" font-size="13" fill="#57606a">set image · rollout</text>
+<path d="M375,930 C401.5,930 401.5,930 428,930" fill="none" stroke="#8a8f98" stroke-width="2" marker-end="url(#ar8a8f98)"/>
+<path d="M590,930 C616.5,930 616.5,930 643,930" fill="none" stroke="#8a8f98" stroke-width="2" marker-end="url(#ar8a8f98)"/>
+<path d="M727,898 L727,803" fill="none" stroke="#8a8f98" stroke-width="2" marker-end="url(#ar8a8f98)"/>
+<text x="30" y="870" font-size="13" font-weight="700" fill="#1f2328">Legend</text>
+<rect x="30" y="882" width="26" height="16" fill="#fff" stroke="#3b8beb" stroke-width="2"/><text x="64" y="895" font-size="12.5" fill="#57606a">pod in AKS</text>
+<rect x="30" y="908" width="26" height="16" rx="5" fill="#eef6fd" stroke="#0078d4" stroke-width="2"/><text x="64" y="921" font-size="12.5" fill="#57606a">Azure managed</text>
+<rect x="30" y="934" width="26" height="16" fill="#fff" stroke="#8a8f98" stroke-width="2" stroke-dasharray="5 3"/><text x="64" y="947" font-size="12.5" fill="#57606a">optional / 0 replicas</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5YWY4NmRkNC03NDIwLTRmZDQtOTY1MS02NjQzOTkyNjI0MzgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaI1M2RF+okcH7VgBeh+ew7UAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphZDRhNmZmOC1kZGMzLTRlNGEtYjU3Mi00NjNiODE0OTlkYzVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoEGXYviDk49qAQ3MZyo9zxgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggsr0VcUzGfszY2m9kOg42lmtluGIBUnPbV/v9NseZg5ikZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDICu6P3eZ8dqqT0ofoCmbQAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIE3Q3HzksllrjusQ8QN/nqFcZHFLlTGppcwNZ8FtuuNxZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTC/Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjlhZjg2ZGQ0LTc0MjAtNGZkNC05NjUxLTY2NDM5OTI2MjQzOC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjY0ZDI4MmMyLTk2NDMtNDQ2Zi05MmFjLTdhYTExZGIwMWEwMHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCyvRVxTMZ+zNjab2Q6DjaWa2W4YgFSc9tX+/02x5mDmKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggf+Ai35up+KgH2ao4ODV/T/rlQUMBxeXkMclE3p7VFl2iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggui38fotRJnUWBCnpv3stsjHuQlMc3zGzAEY2c98Aqb90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQIDKLOqDoEbyiU9WjZNVjhM1/TiSSfxAcN7sQihUA4VzbYLJwW+/4cBzGYoj0J1inceH2/V+SqfmFtdnQtN8/cw=</c2pa:manifest></metadata></svg>
